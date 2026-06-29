@@ -301,11 +301,16 @@ p{margin:0 0 1rem}
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
 
+/* Menu mobile & overlay : masqués par défaut (desktop), affichés sous 1024px */
+.mobile-menu{display:none}
+.menu-overlay{display:none}
+
 /* ============ RESPONSIVE ============ */
 @media (max-width:1024px){
   .menu,.nav-phone{display:none}
   .burger{display:block}
   .site-header .nav{min-height:64px}
+  .menu-overlay{display:block}
   .mobile-menu{
     position:fixed;inset:0 0 0 auto;width:min(320px,86vw);background:var(--ink);
     z-index:70;transform:translateX(100%);transition:transform .34s ease;
